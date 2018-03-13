@@ -1,1 +1,3 @@
 Welcome to the mavenSpringBootDemo wiki!
+
+SpringBoot Demo.
